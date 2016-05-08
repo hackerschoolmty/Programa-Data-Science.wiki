@@ -1,6 +1,6 @@
-%%% Guía para el instructor
+### Guía para el instructor
 
-%% Bienvenida
+## Bienvenida
 
 ¡Muchas gracias por entrarte a esta aventura juntos! Nos encantará tener tu
 input y sobretodo, tu experiencia para dar este taller. Queremos que sea muy
