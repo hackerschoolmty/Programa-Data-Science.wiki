@@ -9,4 +9,4 @@ Data Science Prime Examples
 
 Upgrade Conda Packages: 
 
-- conda update all
+`conda update all`
