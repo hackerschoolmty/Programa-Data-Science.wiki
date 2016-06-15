@@ -10,3 +10,9 @@ Data Science Prime Examples
 Upgrade Conda Packages: 
 
 `conda update all`
+
+-- Miércoles --
+
+- https://datafloq.com/read/small-data-vs-big-data-back-to-the-basic/706
+- http://www.nytimes.com/2015/12/04/opinion/how-many-mass-shootings-are-there-really.html
+- http://www.motherjones.com/politics/2012/12/mass-shootings-mother-jones-full-data
