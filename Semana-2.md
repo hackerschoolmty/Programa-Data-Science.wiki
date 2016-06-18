@@ -16,3 +16,7 @@ Upgrade Conda Packages:
 - https://datafloq.com/read/small-data-vs-big-data-back-to-the-basic/706
 - http://www.nytimes.com/2015/12/04/opinion/how-many-mass-shootings-are-there-really.html
 - http://www.motherjones.com/politics/2012/12/mass-shootings-mother-jones-full-data
+
+-- Viernes --
+
+- https://agile-online.org/Conference_Paper/cds/agile_2015/shortpapers/68/68_Paper_in_PDF.pdf
