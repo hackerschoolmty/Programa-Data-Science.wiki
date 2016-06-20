@@ -2,3 +2,4 @@
 - http://www.uxmatters.com/mt/archives/2014/11/data-informed-design-three-data-stories.php
 - http://optimizely.com
 - http://20bits.com/article/statistical-analysis-and-ab-testing
+- http://www.horace.org/blog/wp-content/uploads/2012/05/How-to-Lie-With-Statistics-1954-Huff.pdf
