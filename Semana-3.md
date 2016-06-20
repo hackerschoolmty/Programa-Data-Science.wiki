@@ -1,0 +1,4 @@
+-- Lunes --
+- http://www.uxmatters.com/mt/archives/2014/11/data-informed-design-three-data-stories.php
+- optimizely.com
+- http://20bits.com/article/statistical-analysis-and-ab-testing
