@@ -11,3 +11,4 @@
 -- Sábado --
 
 - https://drive.google.com/file/d/0BwkOGkk_oaTTNzFoSkxQdjBoLUE/view?usp=sharing
+- https://github.com/crosscompute/crosscompute-tutorials
