@@ -5,3 +5,4 @@
 -- Viernes --
 
 - http://stackoverflow.com/questions/6542274/how-to-train-an-artificial-neural-network-to-play-diablo-2-using-visual-input
+- https://www.youtube.com/watch?v=qv6UVOQ0F44
