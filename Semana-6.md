@@ -1,0 +1,5 @@
+-- Lunes --
+
+- http://www.absentdata.com/windows/mario-v-zelda-interactive-dashboard/
+- https://medium.com/hackerpreneur-magazine/getting-started-with-dashboard-design-505f808cb711#.3199evbn7
+- https://www.amazon.com/Information-Dashboard-Design-Effective-Communication/dp/0596100167
