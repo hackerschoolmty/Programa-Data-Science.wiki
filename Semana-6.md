@@ -6,3 +6,7 @@
 - https://www.amazon.com/Information-Dashboard-Design-Effective-Communication/dp/0596100167
 
 - http://bit.ly/DataProductsHS
+
+-- Sábado --
+
+- Beyond Memorability: Visualization Recognition and Recall
