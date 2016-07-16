@@ -9,5 +9,5 @@
 
 -- Sábado --
 
-- Beyond Memorability: Visualization Recognition and Recall
 - http://www.cs171.org/2016/index.html
+- Beyond Memorability: Visualization Recognition and Recall
