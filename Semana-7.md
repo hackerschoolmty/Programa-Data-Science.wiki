@@ -10,7 +10,7 @@ En este proceso, Elegiremos a un boss.
 - Shelter Animal Outcomes (Intermediate-level): Encontrar un modelo que permita predecir el futuro de un animalito al ser recibido [link](https://www.kaggle.com/c/shelter-animal-outcomes)
 - Bimbo Inventory Demand (Advanced-level): Encontrar un modelo para predecir la demanda desde el histórico de ventas [link](https://www.kaggle.com/c/grupo-bimbo-inventory-demand)
 
-## ¿Qué vamos a calificar??
+## ¿Qué vamos a calificar?
 
 ¡Si, vamos a calificar esta actividad! Vamos a evaluar el uso de las herramientas que vimos durante este curso:
 
