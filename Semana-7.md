@@ -23,6 +23,7 @@ Por supuesto, a quien intente un dataset más avanzado, se le calificará de man
 
 ## Tips
 
+- http://es.slideshare.net/mkajava/how-to-get-started-in-kaggle-competition
 - Puedes ver como evaluar tus modelos en https://www.kaggle.com/c/shelter-animal-outcomes/submit-as
 - Puedes hacer equipo para hacer tu proyecto.
 - Cada reto tiene mucho trabajo de la comunidad en la sección de Kernels, ¡Úsalo!
