@@ -34,4 +34,4 @@ Por supuesto, a quien intente un dataset más avanzado, se le calificará de man
 - Cada hora y media tendremos un standup rápido en el que compartirás que hiciste, que vas a hacer y que te detiene. 
 - Al final, tendremos una sesión de peer programming para comparar exploración, antes de la presentación
 - Definiremos la hora de salida el miércoles en la noche
-- Al menos, una de estas reglas es falsa.
+- Recuerda que independientemente del flujo de datos que tengas, tendrás que demostrar la capacidad de guardar tus datos en una base y hacer queries.
