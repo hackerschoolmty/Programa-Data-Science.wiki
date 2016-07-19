@@ -27,3 +27,11 @@ Por supuesto, a quien intente un dataset más avanzado, se le calificará de man
 - Puedes ver como evaluar tus modelos en https://www.kaggle.com/c/shelter-animal-outcomes/submit-as
 - Puedes hacer equipo para hacer tu proyecto.
 - Cada reto tiene mucho trabajo de la comunidad en la sección de Kernels, ¡Úsalo!
+
+## Reglas del Juego
+- No puedes hacer más de 3 preguntas al instructor durante la sesión
+- Puedes bajar de dificultad en el momento que quieras, puedes subir de dificultad cuando completes el reto al que entraste.
+- Cada hora y media tendremos un standup rápido en el que compartirás que hiciste, que vas a hacer y que te detiene. 
+- Al final, tendremos una sesión de peer programming para comparar exploración, antes de la presentación
+- Definiremos la hora de salida el miércoles en la noche
+
