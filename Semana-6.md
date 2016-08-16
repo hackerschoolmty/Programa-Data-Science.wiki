@@ -11,3 +11,7 @@
 
 - http://www.cs171.org/2016/index.html
 - Beyond Memorability: Visualization Recognition and Recall
+
+-- Material de Clase --
+
+https://www.dropbox.com/s/dxagqkgcb2e0kf3/DataProducts%20S2.pdf?dl=0
