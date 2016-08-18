@@ -1,6 +1,6 @@
 # Data Science Retreat
 
-Es momento de poner a prueba nuestros conocimientos adquiridos durante estas 6 semanas. Viene el momento de aplicar el proceso de data science.
+El eje rector de la hacker school es el proceso de Data Science:
 
 ![Data Science Process](http://www.kdnuggets.com/wp-content/uploads/data-science-process.jpg)
 
