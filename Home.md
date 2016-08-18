@@ -34,7 +34,13 @@ que dure todo el curso a partir de
 
 ## Data Science Retreat
 
-Una semana con el proceso de Data Science de principio a fin.  Tomaremos un dataset,
+Una semana con el proceso de Data Science de principio a fin, que irás adelantando semana con semana con los retos semanales.
+
+En la última semana, retomaremos el dataset,
 lo exploraremos juntos, le haremos trabajo de modelación y visualizaremos sus datos.
 ¡Una experiencia increíble para salir con todo al mundo a aplicarlo a cualquier otro
-conjunto de datos!
+conjunto de datos! 
+
+## Reto semanal
+
+Levanta el repo de tu análisis kaggle. Prepara tu entorno de trabajo python y sube un python notebook con "Hola mundo!"
