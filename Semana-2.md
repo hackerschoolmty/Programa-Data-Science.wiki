@@ -20,3 +20,7 @@ Upgrade Conda Packages:
 -- Viernes --
 
 - https://agile-online.org/Conference_Paper/cds/agile_2015/shortpapers/68/68_Paper_in_PDF.pdf
+
+## Reto semanal
+
+Carga el dataset del nivel que tomaste en una base de datos, y sube un notebook donde demuestres poder llamar los datos desde ella.
