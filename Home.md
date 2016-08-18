@@ -43,4 +43,6 @@ conjunto de datos!
 
 ## Reto semanal
 
-Levanta el repo de tu análisis kaggle. Prepara tu entorno de trabajo python y sube un python notebook con "Hola mundo!"
+- Levanta el repo de tu proyecto final y crea una carpeta llamada "Retos semanales"
+- Prepara tu entorno de trabajo python
+- Sube un python notebook con "Hola mundo!"
