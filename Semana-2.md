@@ -23,4 +23,5 @@ Upgrade Conda Packages:
 
 ## Reto semanal
 
-Carga el dataset del nivel que tomaste en una base de datos, y sube un notebook donde demuestres poder llamar los datos desde ella.
+- Carga el dataset del nivel que tomaste en una base de datos
+- Sube un notebook a la carpeta de retos semanales donde demuestres poder llamar los datos desde ella.
