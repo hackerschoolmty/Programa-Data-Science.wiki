@@ -15,3 +15,7 @@
 -- Material de Clase --
 
 https://www.dropbox.com/s/dxagqkgcb2e0kf3/DataProducts%20S2.pdf?dl=0
+
+## Reto semanal
+
+- Sube tres visualizaciones de datos, ya sean pdf por gráficos que hiciste en otro lado; O un notebook donde estén visualizaciones embebidas. Puntos extras si son html (:
