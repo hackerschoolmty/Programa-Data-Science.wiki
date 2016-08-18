@@ -12,3 +12,7 @@
 
 - https://drive.google.com/file/d/0BwkOGkk_oaTTNzFoSkxQdjBoLUE/view?usp=sharing
 - https://github.com/crosscompute/crosscompute-tutorials
+
+## Reto semanal
+
+- Sube a tu carpeta de repos semanales un notebook donde demuestres tres características interesantes del dataset que elegiste.
